@@ -1,0 +1,7 @@
+/* App-specific styles can go here, but avoiding global pollution */
+.app-container {
+  min-height: 100vh;
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
